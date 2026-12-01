@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any, Mapping
 
 from costing import CostingEngine, milli_cents_to_cents
-from database import COSTING_REBUILD_MARKER, Database
+from Database import COSTING_REBUILD_MARKER, Database
 from models import (
     BusinessError,
     CategorySummary,
