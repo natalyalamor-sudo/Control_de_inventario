@@ -17,7 +17,7 @@ from decimal import Decimal, ROUND_HALF_UP
 import pandas as pd
 import streamlit as st
 
-from database import Database
+from Database import Database
 from formatting import (
     format_datetime,
     format_file_timestamp,
@@ -36,8 +36,18 @@ from models import (
     LayerConsumption,
     MovementKind,
 )
+from reports import build_inventory_workbook, build_kardex_workbook
+from services import InventoryService 
 
+APP_VERSION = '2.0.0'
+LOGGER = logging.getLogger("inventario")
 
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s [%(levelname)s] %(message)s",
+)
+
+#arranque
 def milli_cents_to_cents(value_milli_cents: int) -> int:
     """Redondea un importe expresado en milésimas de centavo a centavos."""
     return int(
