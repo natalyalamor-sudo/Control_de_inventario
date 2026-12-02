@@ -1,4 +1,4 @@
-# Control_de_inventario
+# Control de inventario
 Este es un proyecto pensado para pymes, pues ayuda a tener una organización en sus inventarios. Tiene un sistema CRUD, costeo PEPS/UEPS, restricciones , y copia de seguridad, entre otras.
 
 # Uso de inteligencia artificial.
@@ -21,6 +21,8 @@ Necesito que desarrolles un sistema de gestión de inventarios con las siguiente
 - Registro de movimientos (entradas por compra y salidas por venta, descontando stock automáticamente).
 - Alertas cuando un producto baje de su stock mínimo.
 - Reporte de valoración total del inventario y exportación a Excel (.xlsx).
+- Tarjetas de almacén
+- Funcionalidad de UEPS/PEPS
 
 4. Reglas y restricciones:
 - No permitir salidas de stock mayores a la existencia actual.
