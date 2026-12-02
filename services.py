@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any, Mapping
 
 from costing import CostingEngine, milli_cents_to_cents
-from database import COSTING_REBUILD_MARKER, Database
+from Database import COSTING_REBUILD_MARKER, Database
 from models import (
     BusinessError,
     CategorySummary,
@@ -58,8 +58,8 @@ def _plain_quantity(milli: int) -> str:
 class InventoryService:
     """Fachada única que usa la interfaz para todas las operaciones."""
 
-    def __init__(self, database: Database | None = None) -> None:
-        self.db = database or Database()
+    def __init__(self, Database: Database | None = None) -> None:
+        self.db = Database or Database()
         self.db.initialize()
         self._finish_pending_costing_rebuild()
 

@@ -14,7 +14,7 @@ from typing import Any, Callable
 import pandas as pd
 import streamlit as st
 
-from database import Database
+from Database import Database
 from formatting import (
     format_datetime,
     format_file_timestamp,
