@@ -1,5 +1,5 @@
 # Control de inventario
-Este es un proyecto pensado para pymes, pues ayuda a tener una organización en sus inventarios. Tiene un sistema CRUD, costeo PEPS/UEPS, restricciones , y copia de seguridad, entre otras.
+Este programa genera un inventario apartir de las entradas de mercancia del negocio, las salidas que equivalen a las ventas y es versatil para cualquier negocio
 
 # Uso de inteligencia artificial.
 para la elaboración de este proyecto se utilizó la plataforma de deepsek como promt principal se utilizó: 
