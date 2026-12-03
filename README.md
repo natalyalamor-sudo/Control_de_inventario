@@ -32,3 +32,8 @@ Necesito que desarrolles un sistema de gestión de inventarios con las siguiente
 5. Formato de entrega:
 - Entrega el código dividido por archivos (ej. database.py, models.py, main.py).
 - Incluye los comandos exactos para instalar las librerías necesarias y ejecutar el proyecto paso a paso.      -Incluye también un entorno virtual)
+
+## Enlaces del proyecto
+
+- [Abrir la aplicación en Streamlit](https://controldeinventario-ppq5t6y2xiwcxz7cggqdra.streamlit.app/)
+- [Ver el repositorio en GitHub](https://github.com/natalyalamor-sudo/Control_de_inventario.git)
